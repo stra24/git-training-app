@@ -4,4 +4,4 @@ Gitの練習用ファイルです。
 
 この内容は feature/yukka-update ブランチで追記しました。
 
-itHub上で直接編集しました。
+GitHub上で直接編集しました。
